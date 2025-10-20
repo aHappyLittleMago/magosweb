@@ -1,0 +1,2 @@
+# magosweb
+personal website
